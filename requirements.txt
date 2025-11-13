@@ -15,3 +15,4 @@ SQLAlchemy
 twine
 uvicorn
 hmoviessdk
+streamlit

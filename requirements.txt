@@ -1,0 +1,17 @@
+
+fastapi[all]
+fastparquet
+httpx
+ipykernel
+pandas
+pillow
+plotly
+plotly-express
+pyarrow
+pydantic
+python-dotenv
+seaborn
+SQLAlchemy
+twine
+uvicorn
+hmoviessdk
